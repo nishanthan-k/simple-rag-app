@@ -1,0 +1,5 @@
+langchain
+langgraph
+langchain-huggingface
+huggingface-hub
+python-dotenv
