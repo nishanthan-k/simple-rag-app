@@ -2,4 +2,6 @@ langchain
 langgraph
 langchain-huggingface
 huggingface-hub
+fastapi
+uvicorn
 python-dotenv
